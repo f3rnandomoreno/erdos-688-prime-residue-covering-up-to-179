@@ -1,0 +1,5 @@
+174 L=3 cov:status=COVER | n=174 q=5 sym=1 nprimes=38 nodes=462055101 status=NOCOVER t=91s
+175 L=3 cov:status=COVER | n=175 q=5 sym=1 nprimes=38 nodes=406585036 status=NOCOVER t=80s
+176 L=3 cov:status=COVER | n=176 q=5 sym=1 nprimes=38 nodes=292309185 status=NOCOVER t=57s
+177 L=3 cov:status=COVER | n=177 q=5 sym=1 nprimes=38 nodes=165750924 status=NOCOVER t=33s
+178 L=3 cov:status=COVER | n=178 q=5 sym=1 nprimes=38 nodes=110670073 status=NOCOVER t=24s

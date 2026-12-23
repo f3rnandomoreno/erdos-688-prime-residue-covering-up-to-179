@@ -1,0 +1,321 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Exact values of the covering exponent of Erd\H{o}s Problem \#688\\ for $11\le n\le 179$}
+\author{Fernando Moreno Ruiz}
+\date{23 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Let $L(n)$ be the largest prime $q\le n$ such that one residue class $a_p \bmod p$ for every
+prime $q\le p\le n$ covers all of $\{1,\dots,n\}$; the quantity $\epsilon_n$ of Erd\H{o}s
+Problem \#688 equals $\log L(n)/\log n$. We compute $L(n)$ exactly for $11\le n\le 179$.
+In particular $L(n)=3$ for every $67\le n\le 179$, and $L(n)\ge 5$ never occurs in this range.
+The values for $n\le 70$ were already known and are reproduced. Lower bounds come from explicit coverings, checked by two
+independent checkers. Upper bounds come from an exact branch-and-bound search,
+from a cube-and-conquer SAT computation with DRAT proofs checked by \texttt{drat-trim}
+(for $n\le 150$), and from an independent re-implementation by a referee.
+The result is computational and finite. It says nothing about the asymptotic question.
+\end{abstract}
+
+\section{The problem and the quantity computed}
+
+Erd\H{o}s Problem \#688 \cite{Er79,Er80} (see also its formalisation in Formal Conjectures
+\cite{FC}) asks the following. For $n\ge 2$, let $\epsilon_n$ be maximal such that there are
+residue classes $a_p \bmod p$, one for every prime $n^{\epsilon_n}<p\le n$, such that every
+integer in $[1,n]$ lies in at least one of them. The question is to estimate $\epsilon_n$,
+and in particular whether $\epsilon_n=o(1)$.
+
+For a prime $q\le n$, write $\mathcal P(n,q)=\{p \text{ prime}: q\le p\le n\}$.
+We say that $\mathcal P(n,q)$ \emph{covers} if there are classes $a_p$, $p\in\mathcal P(n,q)$,
+whose union contains $[1,n]$. Put
+\[
+L(n)=\max\{q\le n \text{ prime}: \mathcal P(n,q)\text{ covers}\}.
+\]
+For every $n$ considered here some prime $q$ works (Theorem~\ref{thm:main}), so $L(n)$ is defined.
+As shown in the public working report on \#688 \cite{EPD}, eq.~(2.2),
+\[
+\epsilon_n=\frac{\log L(n)}{\log n},
+\]
+where $\epsilon_n$ is read as a supremum. For every $\eta<\log_n L(n)$, the admissible primes
+include all of $\mathcal P(n,L(n))$. At $\eta=\log_n L(n)$, the prime $L(n)$ itself is
+excluded by the strict inequality, and the remaining primes do not cover by maximality.
+Equivalently (CRT), $\mathcal P(n,q)$ covers if and only if
+$j\bigl(\prod_{p\in\mathcal P(n,q)}p\bigr)>n$, where $j$ is Jacobsthal's function \cite{EPD}.
+
+\begin{lemma}[monotonicity]\label{lem:mono}
+If $\mathcal P(n,q)$ covers and $q_0<q$ is prime, then $\mathcal P(n,q_0)$ covers.
+Consequently $\{q:\mathcal P(n,q)\text{ covers}\}$ is an initial segment of the primes
+$\le n$. Hence $L(n)=q$ follows from (i) a covering by $\mathcal P(n,q)$ and (ii) a proof
+that $\mathcal P(n,q')$ does not cover, where $q'$ is the prime following $q$.
+\end{lemma}
+\begin{proof}
+Keep the classes of a covering by $\mathcal P(n,q)$ and give each prime of
+$\mathcal P(n,q_0)\setminus\mathcal P(n,q)$ an arbitrary class. Adding classes cannot
+uncover a point. For the consequence: if $\mathcal P(n,q')$ does not cover, then by the
+first part no $\mathcal P(n,q'')$ with $q''\ge q'$ covers.
+\end{proof}
+
+\section{Result}
+
+\begin{theorem}\label{thm:main}
+For $11\le n\le 179$:
+\[
+L(n)=\begin{cases}
+2, & n\in[11,42]\cup[45,46]\cup[50,60]\cup\{66\},\\
+3, & n\in[43,44]\cup[47,49]\cup[61,65]\cup[67,179].
+\end{cases}
+\]
+In particular $\epsilon_n=\log 3/\log n$ for $67\le n\le 179$.
+\end{theorem}
+
+The theorem is a computer-assisted statement; Section~\ref{sec:coverage} lists exactly
+which computations support each range. The coverings (one line per $n$) are in
+\texttt{witnesses.txt}. For example, for $n=179$ every integer of $[1,179]$ lies in one of
+the 40 listed classes, one for each prime $3\le p\le 179$.
+
+\section{Two lemmas used by every search}
+
+For $U\subseteq[1,n]$, a prime $p$ and a residue $r$, write
+$\mathrm{cnt}_p(r)=|U\cap\{x: x\equiv r \bmod p\}|$ and $g_p(U)=\max_r \mathrm{cnt}_p(r)$.
+
+\begin{lemma}[capacity / union bound]\label{lem:cap}
+If classes $a_p$, $p\in R$, cover $U$, then
+$\sum_{p\in R}\mathrm{cnt}_p(a_p)\ge|U|$, and therefore $\sum_{p\in R} g_p(U)\ge |U|$.
+In particular, if $C_n(q)=\sum_{p\in\mathcal P(n,q)}\lceil n/p\rceil<n$, then
+$\mathcal P(n,q)$ does not cover.
+\end{lemma}
+\begin{proof}
+$U=\bigcup_p (U\cap\{x\equiv a_p\})$, so $|U|\le\sum_p \mathrm{cnt}_p(a_p)\le\sum_p g_p(U)$.
+For $U=[1,n]$ we have $g_p\le\lceil n/p\rceil$.
+\end{proof}
+
+\begin{lemma}[reflection]\label{lem:refl}
+Let $\sigma(x)=n+1-x$ and $\sigma_p(r)=(n+1-r)\bmod p$. If $\{a_p\}$ covers a set $T$ with
+$\sigma(T)=T$, then $\{\sigma_p(a_p)\}$ covers $T$. Hence, when searching for a covering of
+$[1,n]$, one may restrict the first prime $p_0$ to residues $r\le\sigma_{p_0}(r)$. More
+generally, one may restrict the $k$-th prime in this way as long as the residues already
+fixed for the earlier primes are all fixed points of their $\sigma_p$.
+\end{lemma}
+\begin{proof}
+$x\equiv a_p \pmod p$ if and only if $n+1-x\equiv n+1-a_p \pmod p$. So the reflected
+classes cover $\sigma(T)=T$. Each $\sigma_p$ is an involution, so every orbit $\{r,\sigma_p(r)\}$
+contains a residue $\le$ its image. Reflection does not change residues that are fixed points.
+\end{proof}
+
+\section{Methods}
+
+\paragraph{(a) Exact search in C++ (\texttt{code/cover688.cpp}).}
+Every impossibility in the table was produced by the configuration \texttt{--prefix 99}. In
+this configuration the program does a depth-first search over the primes of
+$\mathcal P(n,q)$ in increasing order. Each prime is branched over all its residues, subject
+to three rules:
+\begin{itemize}
+\item[(B)] the node is pruned if $\sum_{p\in R}g_p(U)<|U|$, where $U$ is the set of points not
+yet covered and $R$ the set of primes still free (Lemma~\ref{lem:cap});
+\item[(F)] a residue $r$ of the current prime $p$ is skipped if
+$g_p(U)-\mathrm{cnt}_p(r)>S:=\sum_{p'\in R}g_{p'}(U)-|U|$. Such a branch would be pruned by
+(B) at the next level, because $\sum_{p'\ne p}g_{p'}\ge|U|-\mathrm{cnt}_p(r)$ is necessary and
+the $g$'s can only decrease as $U$ shrinks;
+\item[(S)] reflection, as in Lemma~\ref{lem:refl}.
+\end{itemize}
+The program also contains point branching and a sibling-dominance rule (both proved
+in its header). They are used only by randomised probes that search for coverings, whose
+answers are checked independently, and by variant controls. They never take part in an
+impossibility proof of the table. A NOCOVER answer is printed only if the search finished
+without hitting a node limit.
+
+\paragraph{(b) Cube-and-conquer SAT with DRAT (\texttt{code/sat688cc.py}).}
+This program was written independently of (a). A \emph{cube} fixes the residues of the $k$
+smallest primes. Starting from the empty cube, a cube that is not closed is split on the
+next prime over \emph{all} its residues; reflection is used only on the first prime
+(Lemma~\ref{lem:refl}). Hence the leaves are exhaustive. For a cube $c$ let $U$ be the set of
+points it leaves uncovered and $R$ the set of free primes. The cube is closed in one of
+two ways:
+\begin{itemize}
+\item \emph{cap}: $\sum_{p\in R}g_p(U)<|U|$ (Lemma~\ref{lem:cap}), evaluated in Python;
+\item \emph{drat}: CaDiCaL~1.9.5 \cite{BH} proves unsatisfiable the CNF $G_c=F_c\wedge K_c$, and
+\texttt{drat-trim} \cite{WHH} (commit \texttt{2e3b2dc}) verifies its DRAT proof against the written CNF.
+\end{itemize}
+Here $F_c$ is the literal restriction of the problem: variables $y_{p,r}$ for
+$\mathrm{cnt}_p(r)\ge1$, pairwise at-most-one for each $p$, and one covering clause
+$\bigvee_{p\in R}y_{p,x\bmod p}$ for each $x\in U$. $K_c$ is an implied capacity
+constraint: variables $w_{p,k}$ ($1\le k\le g_p$), clauses
+$\neg w_{p,k}\vee\bigvee_{r:\mathrm{cnt}_p(r)\ge k}y_{p,r}$, and a totalizer encoding of
+$\sum w_{p,k}\ge|U|$. A cube whose budget of 500 conflicts runs out is split further.
+
+\begin{lemma}\label{lem:sat}
+If a covering extends the cube $c$, then $G_c$ is satisfiable.
+\end{lemma}
+\begin{proof}
+Put $y_{p,a_p}=1$ when $\mathrm{cnt}_p(a_p)\ge1$, every other $y$ false, and
+$w_{p,k}=[\mathrm{cnt}_p(a_p)\ge k]$. The at-most-one and $w$-clauses hold, and every $x\in U$
+is covered by a free prime. Moreover $\sum_{p,k} w_{p,k}=\sum_p\mathrm{cnt}_p(a_p)\ge|U|$ by
+Lemma~\ref{lem:cap}, so the totalizer can be satisfied by correctness of the encoding.
+\end{proof}
+
+\emph{What is and is not machine-checked in (b).} \texttt{drat-trim} checks only that each
+\emph{drat} leaf CNF is unsatisfiable. The following are not machine-checked:
+\begin{itemize}
+\item the enumeration of the cube tree;
+\item the \emph{cap} leaves;
+\item Lemma~\ref{lem:sat};
+\item the Python code that generates the CNFs.
+\end{itemize}
+These are short and were reviewed by the referee (Section~\ref{sec:how}), but (b) is not a
+DRAT proof of the whole problem. Such a full proof (plain encoding, no cubes, no implied
+constraint) was only feasible in exploratory runs up to $n\approx40$: CDCL solvers cannot
+efficiently perform the counting of Lemma~\ref{lem:cap}.
+
+\emph{Observation.} For $q'=5$ and $61\le n\le97$, $n\ne 90$, all cubes of (b) are closed by
+\emph{cap}. Each closure is the union bound \emph{after} fixing the residues of $5$, $7$ and
+sometimes $11$, not a global count: $C_n(5)\ge n$ throughout this range. For $n=90$ and for
+every $98\le n\le150$, DRAT leaves occur. In total about $2.9\cdot10^4$ DRAT leaves were
+verified, with about $1.0$\,GB of proofs, and none failed.
+
+\paragraph{Coverings.}
+The coverings came from randomised runs of (a), which stop at the first covering found.
+They were checked by two independent checkers, \texttt{code/verify\_witness.py} and the
+referee's \texttt{referee/miverif.py}. Each checks that the moduli are exactly
+$\mathcal P(n,L)$ and that $[1,n]$ is covered.
+
+\section{What supports each range}\label{sec:coverage}
+
+\begin{center}
+\small
+\begin{tabular}{@{}p{3.3cm}p{4.6cm}p{6.2cm}@{}}
+\toprule
+$n$ & lower bound $L(n)\ge L$ & upper bound ($\mathcal P(n,q')$ does not cover)\\
+\midrule
+11--12, 43--44, 47--49 & covering, 2 checkers & $C_n(q')<n$ (Lemma~\ref{lem:cap})\\
+other $n\le 150$ & covering, 2 checkers; also found by (b)$^{*}$ & (a), (b), referee's search\\
+151--179 & covering, 2 checkers & (a) and referee's search; also (b) for $n=156$\\
+\bottomrule
+\end{tabular}
+\end{center}
+$^{*}$The SAT side also found coverings for $n\in[11,99]\cup[101,104]\cup[106,108]\cup\{111\}$.
+Its searches for $n=100,105,109,110$ and $112\le n\le 150$ ran out of time; there the
+lower bound rests on the coverings from (a) alone.
+
+For $151\le n\le179$ the two upper-bound computations are independent
+\emph{implementations} of the same kind of algorithm (depth-first search over the primes with
+the union bound), not two different methods. Only $n=156$ there also has a SAT/DRAT
+certificate.
+
+Running times for the hardest upper bounds (one core): (a) needs under $1$\,s for every
+$n\le160$, at most $2.4$\,s for $n\in[161,166]$, between $6$ and $57$\,s for $n\in[167,178]$, and $252$\,s for $n=179$
+($9.3\cdot10^7$ nodes). (b) needs $282$\,s for $n=150$. The referee's search needs $289$\,s
+for $n=179$ ($1.38\cdot10^9$ nodes). For $q'=3$ the hardest case is $n=66$: (a) needs
+$9.1\cdot10^4$ nodes, and (b) closes it with $14\,478$ cubes, of which $5\,524$ are DRAT leaves.
+
+\paragraph{Controls.}
+\begin{itemize}
+\item \emph{Variants of (a).} Eight variants switch pruning rules on and off. On 180
+instances ($11\le n\le100$, $q\in\{L(n),q'\}$) they give 0 disagreements; 89 slow variant runs
+stopped at a $5\cdot10^7$ node limit without conclusion.
+\item \emph{One prime removed.} We took 244 instances: $n\equiv 2\pmod 3$ in
+$[11,68]$, $q=L(n)$, with one prime of $\mathcal P(n,q)$ removed. (a) and (b) agree on all of
+them (128 cover, 116 do not).
+\item \emph{Planted.} On 150 planted coverings of random targets, (a) always finds a
+covering; (b) finds one in 139 cases and times out in 11.
+\item \emph{Brute force.} Exhaustive search on small instances gives no mismatch
+(scripts \path{code/brute_cover688.py} and \path{referee/brute.py}).
+\item \emph{drat-trim.} An empty or bogus proof is rejected; a genuine one is accepted.
+\end{itemize}
+
+\section{Prior work and what is new}
+
+The working report of Erd\H{o}s Problem a Day \cite{EPD} computed $L(n)$ exactly for
+$11\le n\le70$ with a standalone exhaustive verifier. Our values agree for all 60 of them.
+The same report shows $\limsup\epsilon_n\le e^{-1}$ and notes that its search at $n=100$ did
+not finish.
+
+The repository \cite{ZX} contains Lean~4 certificates (using \texttt{native\_decide}) of
+coverings, i.e.\ \emph{lower bounds} only, for $n\le100$. They include $p_{\min}=3$ for
+$67\le n\le100$. Its upper bounds are unproved CP-SAT time-outs, as its README states.
+
+What is new here:
+\begin{itemize}
+\item the upper bounds $L(n)\le3$ for $71\le n\le179$;
+\item the lower bounds $L(n)\ge3$ for $101\le n\le179$;
+\item hence the exact values for $71\le n\le179$.
+\end{itemize}
+We found no computation of $L(n)$ or $\epsilon_n$ beyond $n=70$ in the literature or on OEIS.
+That search miss does not prove that none exists.
+
+\section{What this note does not say}
+
+\begin{itemize}
+\item Nothing asymptotic: whether $\epsilon_n\to0$ is untouched.
+\item Nothing for $n>179$, where $L(n)$ might drop back to $2$ (as at $n=66$) or rise to $5$.
+\item The difficulty of refuting $q=5$ grows irregularly with $n$. At $n=180$, (a) did not
+finish within $6\cdot10^7$ nodes.
+\item Nothing is formalised in a proof assistant. Reliability rests on the compilers, CaDiCaL,
+drat-trim, the Python code that generates the CNFs, and the agreement of independent
+implementations.
+\end{itemize}
+
+\section{How this was produced}\label{sec:how}
+
+This work was produced with AI agents (Claude, running in Claude Code).
+\begin{itemize}
+\item One agent wrote the programs \texttt{cover688.cpp}, \texttt{sat688cc.py} and the
+checkers, and ran all the computations and controls.
+\item A second, independent agent acted as referee. Before reading the authors' search code,
+it wrote its own witness checker (\texttt{miverif.py}) and its own exact search
+(\texttt{mysearch.cpp}: depth-first search over the primes in increasing order, union bound,
+reflection only on the first prime). With it, the referee:
+\begin{itemize}
+\item checked all 169 coverings and the 97 coverings found by the SAT side;
+\item produced 169 coverings of its own;
+\item proved non-covering by the next prime for every $11\le n\le179$, in two runs that agree
+node for node ($n=179$: $1.38\cdot10^9$ nodes, 268--289\,s);
+\item also proved it without reflection for $67\le n\le166$;
+\item validated its search against brute force on 580 small instances, with 0 disagreements.
+\end{itemize}
+The referee also:
+\begin{itemize}
+\item rebuilt \texttt{cover688} and reproduced the exact logged node counts for
+$n=157,163,173,179$;
+\item reran \texttt{sat688cc.py} with its own drat-trim build for $n=156$
+($10\,828$ DRAT leaves, all verified, and $339\,847$ capacity leaves; 1117\,s);
+\item checked the pruning rules (B), (F), (S), the prefix branching, Lemma~\ref{lem:sat} and
+the exhaustiveness of the cube tree.
+\end{itemize}
+It found nothing that breaks the table. Its minor objections have been addressed in this
+version: which rules actually certify the table, the precise wording about the
+$61\le n\le 97$ cube closures, the exact scope of the SAT certificate, and the list of shipped
+files.
+\end{itemize}
+The programs, the logs and the referee's code accompany this note.
+
+\begin{thebibliography}{9}
+\bibitem{Er79} P.~Erd\H{o}s, Some unconventional problems in number theory,
+\emph{Acta Math. Acad. Sci. Hungar.} \textbf{33} (1979), 71--80.
+\bibitem{Er80} P.~Erd\H{o}s, A survey of problems in combinatorial number theory,
+\emph{Ann. Discrete Math.} \textbf{6} (1980), 89--115.
+\bibitem{FC} Google DeepMind, Formal Conjectures, \texttt{ErdosProblems/688},
+\url{https://google-deepmind.github.io/formal-conjectures/doc/FormalConjectures/ErdosProblems/688.html}.
+\bibitem{EPD} Erd\H{o}s Problem a Day, \#688 working report: live check, exact reduction,
+upper bound, and finite certification (27 July 2026).
+\bibitem{ZX} ZeroxLeVrai, \texttt{erdos-688-lean-proof},
+\url{https://github.com/ZeroxLeVrai/erdos-688-lean-proof}.
+\bibitem{BH} A.~Biere, K.~Fazekas, M.~Fleury, M.~Heisinger, CaDiCaL, Kissat, Paracooba,
+Plingeling and Treengeling entering the SAT Competition 2020.
+\bibitem{WHH} N.~Wetzler, M.~J.~H. Heule, W.~A. Hunt Jr., DRAT-trim: efficient checking and
+trimming using expressive clausal proofs, \emph{SAT 2014}, LNCS 8561, 422--429.
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,280 @@
+RESULT n=11 q=2 nprimes=5 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.01 status=COVER witness=2:1,3:2,5:4,7:6,11:10 wall=0.1
+RESULT n=12 q=2 nprimes=5 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=21 drat_bytes=0 drat_time=0.0 time=0.00 status=COVER witness=2:1,3:1,5:2,7:1,11:6 wall=0.0
+RESULT n=13 q=3 nprimes=5 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=1 unsat_nodrat=0 maxconf=14 drat_bytes=152 drat_time=0.03 time=0.03 status=NOCOVER wall=0.1
+RESULT n=13 q=2 nprimes=6 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.00 status=COVER witness=2:1,3:2,5:4,7:6,11:10,13:12 wall=0.0
+RESULT n=14 q=3 nprimes=5 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=1 unsat_nodrat=0 maxconf=10 drat_bytes=137 drat_time=0.03 time=0.03 status=NOCOVER wall=0.1
+RESULT n=14 q=2 nprimes=6 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.00 status=COVER witness=2:1,3:2,5:4,7:6,11:10,13:12 wall=0.0
+RESULT n=15 q=3 nprimes=5 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=1 unsat_nodrat=0 maxconf=13 drat_bytes=120 drat_time=0.03 time=0.03 status=NOCOVER wall=0.1
+RESULT n=15 q=2 nprimes=6 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.00 status=COVER witness=2:1,3:2,5:4,7:6,11:10,13:12 wall=0.0
+RESULT n=16 q=3 nprimes=5 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=1 unsat_nodrat=0 maxconf=24 drat_bytes=280 drat_time=0.02 time=0.03 status=NOCOVER wall=0.1
+RESULT n=16 q=2 nprimes=6 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=29 drat_bytes=0 drat_time=0.0 time=0.00 status=COVER witness=2:1,3:0,5:4,7:2,11:10,13:8 wall=0.0
+RESULT n=17 q=3 nprimes=6 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=1 unsat_nodrat=0 maxconf=165 drat_bytes=1973 drat_time=0.03 time=0.03 status=NOCOVER wall=0.1
+RESULT n=17 q=2 nprimes=7 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.00 status=COVER witness=2:1,3:2,5:4,7:6,11:10,13:12,17:16 wall=0.0
+RESULT n=18 q=3 nprimes=6 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=1 unsat_nodrat=0 maxconf=151 drat_bytes=1929 drat_time=0.03 time=0.03 status=NOCOVER wall=0.1
+RESULT n=18 q=2 nprimes=7 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=46 drat_bytes=0 drat_time=0.0 time=0.00 status=COVER witness=2:1,3:1,5:2,7:1,11:6,13:1,17:1 wall=0.0
+RESULT n=19 q=3 nprimes=7 sym budget=500 cubes=3 split=1 empty=0 cap=2 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.00 status=NOCOVER wall=0.0
+RESULT n=19 q=2 nprimes=8 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.00 status=COVER witness=2:1,3:2,5:4,7:6,11:10,13:12,17:16,19:18 wall=0.0
+RESULT n=20 q=3 nprimes=7 sym budget=500 cubes=3 split=1 empty=0 cap=2 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.00 status=NOCOVER wall=0.0
+RESULT n=20 q=2 nprimes=8 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.00 status=COVER witness=2:1,3:2,5:4,7:6,11:10,13:12,17:16,19:18 wall=0.0
+RESULT n=21 q=3 nprimes=7 sym budget=500 cubes=3 split=1 empty=0 cap=2 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.00 status=NOCOVER wall=0.0
+RESULT n=21 q=2 nprimes=8 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.00 status=COVER witness=2:1,3:2,5:4,7:6,11:10,13:12,17:16,19:18 wall=0.0
+RESULT n=22 q=3 nprimes=7 sym budget=500 cubes=3 split=1 empty=0 cap=1 drat=1 unsat_nodrat=0 maxconf=6 drat_bytes=192 drat_time=0.03 time=0.03 status=NOCOVER wall=0.1
+RESULT n=22 q=2 nprimes=8 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=5 drat_bytes=0 drat_time=0.0 time=0.00 status=COVER witness=2:1,3:1,5:2,7:1,11:6,13:1,17:1,19:1 wall=0.0
+RESULT n=23 q=3 nprimes=8 sym budget=500 cubes=3 split=1 empty=0 cap=0 drat=2 unsat_nodrat=0 maxconf=65 drat_bytes=1245 drat_time=0.06 time=0.07 status=NOCOVER wall=0.1
+RESULT n=23 q=2 nprimes=9 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.00 status=COVER witness=2:1,3:2,5:4,7:6,11:10,13:12,17:16,19:18,23:22 wall=0.0
+RESULT n=24 q=3 nprimes=8 sym budget=500 cubes=3 split=1 empty=0 cap=0 drat=2 unsat_nodrat=0 maxconf=79 drat_bytes=1424 drat_time=0.06 time=0.07 status=NOCOVER wall=0.1
+RESULT n=24 q=2 nprimes=9 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.00 status=COVER witness=2:1,3:2,5:4,7:6,11:10,13:12,17:16,19:18,23:22 wall=0.0
+RESULT n=25 q=3 nprimes=8 sym budget=500 cubes=3 split=1 empty=0 cap=0 drat=2 unsat_nodrat=0 maxconf=34 drat_bytes=715 drat_time=0.06 time=0.06 status=NOCOVER wall=0.1
+RESULT n=25 q=2 nprimes=9 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.00 status=COVER witness=2:1,3:2,5:4,7:6,11:10,13:12,17:16,19:18,23:22 wall=0.0
+RESULT n=26 q=3 nprimes=8 sym budget=500 cubes=3 split=1 empty=0 cap=1 drat=1 unsat_nodrat=0 maxconf=27 drat_bytes=239 drat_time=0.03 time=0.03 status=NOCOVER wall=0.1
+RESULT n=26 q=2 nprimes=9 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.00 status=COVER witness=2:1,3:2,5:4,7:6,11:10,13:12,17:16,19:18,23:22 wall=0.0
+RESULT n=27 q=3 nprimes=8 sym budget=500 cubes=3 split=1 empty=0 cap=2 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.00 status=NOCOVER wall=0.0
+RESULT n=27 q=2 nprimes=9 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.00 status=COVER witness=2:1,3:2,5:4,7:6,11:10,13:12,17:16,19:18,23:22 wall=0.0
+RESULT n=28 q=3 nprimes=8 sym budget=500 cubes=3 split=1 empty=0 cap=2 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.00 status=NOCOVER wall=0.0
+RESULT n=28 q=2 nprimes=9 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=74 drat_bytes=0 drat_time=0.0 time=0.00 status=COVER witness=2:0,3:1,5:1,7:3,11:5,13:2,17:9,19:4,23:1 wall=0.0
+RESULT n=29 q=3 nprimes=9 sym budget=500 cubes=3 split=1 empty=0 cap=2 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.01 status=NOCOVER wall=0.0
+RESULT n=29 q=2 nprimes=10 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.00 status=COVER witness=2:1,3:2,5:4,7:6,11:10,13:12,17:16,19:18,23:22,29:28 wall=0.0
+RESULT n=30 q=3 nprimes=9 sym budget=500 cubes=3 split=1 empty=0 cap=2 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.00 status=NOCOVER wall=0.0
+RESULT n=30 q=2 nprimes=10 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=41 drat_bytes=0 drat_time=0.0 time=0.00 status=COVER witness=2:1,3:1,5:3,7:2,11:9,13:1,17:6,19:12,23:1,29:26 wall=0.0
+RESULT n=31 q=3 nprimes=10 sym budget=500 cubes=13 split=3 empty=0 cap=9 drat=1 unsat_nodrat=0 maxconf=33 drat_bytes=526 drat_time=0.03 time=0.04 status=NOCOVER wall=0.1
+RESULT n=31 q=2 nprimes=11 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.00 status=COVER witness=2:1,3:2,5:4,7:6,11:10,13:12,17:16,19:18,23:22,29:28,31:30 wall=0.0
+RESULT n=32 q=3 nprimes=10 sym budget=500 cubes=8 split=2 empty=0 cap=4 drat=2 unsat_nodrat=0 maxconf=478 drat_bytes=12131 drat_time=0.05 time=0.07 status=NOCOVER wall=0.1
+RESULT n=32 q=2 nprimes=11 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.00 status=COVER witness=2:1,3:2,5:4,7:6,11:10,13:12,17:16,19:18,23:22,29:28,31:30 wall=0.0
+RESULT n=33 q=3 nprimes=10 sym budget=500 cubes=3 split=1 empty=0 cap=0 drat=2 unsat_nodrat=0 maxconf=478 drat_bytes=13163 drat_time=0.06 time=0.07 status=NOCOVER wall=0.1
+RESULT n=33 q=2 nprimes=11 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.00 status=COVER witness=2:1,3:2,5:4,7:6,11:10,13:12,17:16,19:18,23:22,29:28,31:30 wall=0.0
+RESULT n=34 q=3 nprimes=10 sym budget=500 cubes=8 split=2 empty=0 cap=3 drat=3 unsat_nodrat=0 maxconf=357 drat_bytes=8241 drat_time=0.09 time=0.10 status=NOCOVER wall=0.1
+RESULT n=34 q=2 nprimes=11 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.00 status=COVER witness=2:1,3:2,5:4,7:6,11:10,13:12,17:16,19:18,23:22,29:28,31:30 wall=0.0
+RESULT n=35 q=3 nprimes=10 sym budget=500 cubes=3 split=1 empty=0 cap=0 drat=2 unsat_nodrat=0 maxconf=255 drat_bytes=5495 drat_time=0.06 time=0.07 status=NOCOVER wall=0.1
+RESULT n=35 q=2 nprimes=11 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.00 status=COVER witness=2:1,3:2,5:4,7:6,11:10,13:12,17:16,19:18,23:22,29:28,31:30 wall=0.0
+RESULT n=36 q=3 nprimes=10 sym budget=500 cubes=8 split=2 empty=0 cap=5 drat=1 unsat_nodrat=0 maxconf=113 drat_bytes=1144 drat_time=0.03 time=0.04 status=NOCOVER wall=0.1
+RESULT n=36 q=2 nprimes=11 sym budget=500 cubes=2 split=1 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=53 drat_bytes=0 drat_time=0.0 time=0.01 status=COVER witness=2:0,3:1,5:0,7:3,11:0,13:9,17:1,19:4,23:21,29:27,31:29 wall=0.0
+RESULT n=37 q=3 nprimes=11 sym budget=500 cubes=13 split=3 empty=0 cap=2 drat=8 unsat_nodrat=0 maxconf=373 drat_bytes=18781 drat_time=0.23 time=0.27 status=NOCOVER wall=0.3
+RESULT n=37 q=2 nprimes=12 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.00 status=COVER witness=2:1,3:2,5:4,7:6,11:10,13:12,17:16,19:18,23:22,29:28,31:30,37:36 wall=0.0
+RESULT n=38 q=3 nprimes=11 sym budget=500 cubes=13 split=3 empty=0 cap=3 drat=7 unsat_nodrat=0 maxconf=61 drat_bytes=5123 drat_time=0.19 time=0.22 status=NOCOVER wall=0.3
+RESULT n=38 q=2 nprimes=12 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.00 status=COVER witness=2:1,3:2,5:4,7:6,11:10,13:12,17:16,19:18,23:22,29:28,31:30,37:36 wall=0.0
+RESULT n=39 q=3 nprimes=11 sym budget=500 cubes=8 split=2 empty=0 cap=2 drat=4 unsat_nodrat=0 maxconf=465 drat_bytes=14563 drat_time=0.12 time=0.14 status=NOCOVER wall=0.2
+RESULT n=39 q=2 nprimes=12 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.01 status=COVER witness=2:1,3:2,5:4,7:6,11:10,13:12,17:16,19:18,23:22,29:28,31:30,37:36 wall=0.0
+RESULT n=40 q=3 nprimes=11 sym budget=500 cubes=13 split=3 empty=0 cap=5 drat=5 unsat_nodrat=0 maxconf=86 drat_bytes=4396 drat_time=0.13 time=0.16 status=NOCOVER wall=0.2
+RESULT n=40 q=2 nprimes=12 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=12 drat_bytes=0 drat_time=0.0 time=0.00 status=COVER witness=2:1,3:1,5:1,7:5,11:2,13:1,17:1,19:1,23:8,29:1,31:1,37:1 wall=0.0
+RESULT n=41 q=3 nprimes=12 sym budget=500 cubes=41 split=7 empty=0 cap=17 drat=17 unsat_nodrat=0 maxconf=177 drat_bytes=19542 drat_time=0.44 time=0.50 status=NOCOVER wall=0.5
+RESULT n=41 q=2 nprimes=13 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.00 status=COVER witness=2:1,3:2,5:4,7:6,11:10,13:12,17:16,19:18,23:22,29:28,31:30,37:36,41:40 wall=0.0
+RESULT n=42 q=3 nprimes=12 sym budget=500 cubes=34 split=6 empty=0 cap=10 drat=18 unsat_nodrat=0 maxconf=155 drat_bytes=21286 drat_time=0.48 time=0.54 status=NOCOVER wall=0.6
+RESULT n=42 q=2 nprimes=13 sym budget=500 cubes=2 split=1 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=93 drat_bytes=0 drat_time=0.0 time=0.01 status=COVER witness=2:0,3:1,5:1,7:2,11:6,13:2,17:5,19:3,23:10,29:27,31:29,37:35,41:39 wall=0.0
+RESULT n=43 q=3 nprimes=13 sym budget=500 cubes=10 split=4 empty=0 cap=1 drat=4 unsat_nodrat=0 maxconf=216 drat_bytes=6096 drat_time=0.1 time=0.13 status=COVER witness=3:0,5:0,7:1,11:4,13:2,17:14,19:13,23:11,29:19,31:7,37:23,41:16,43:17 wall=0.2
+RESULT n=44 q=3 nprimes=13 sym budget=500 cubes=83 split=13 empty=0 cap=29 drat=40 unsat_nodrat=0 maxconf=330 drat_bytes=64869 drat_time=1.08 time=1.24 status=COVER witness=3:1,5:1,7:2,11:5,13:3,17:15,19:14,23:12,29:24,31:8,37:18,41:20,43:17 wall=1.3
+RESULT n=45 q=3 nprimes=13 sym budget=500 cubes=138 split=18 empty=0 cap=63 drat=57 unsat_nodrat=0 maxconf=330 drat_bytes=83137 drat_time=1.45 time=1.65 status=NOCOVER wall=1.7
+RESULT n=45 q=2 nprimes=14 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.00 status=COVER witness=2:1,3:2,5:4,7:6,11:10,13:12,17:16,19:18,23:22,29:28,31:30,37:36,41:40,43:42 wall=0.0
+RESULT n=46 q=3 nprimes=13 sym budget=500 cubes=105 split=15 empty=0 cap=34 drat=56 unsat_nodrat=0 maxconf=397 drat_bytes=96235 drat_time=1.46 time=1.65 status=NOCOVER wall=1.7
+RESULT n=46 q=2 nprimes=14 sym budget=500 cubes=2 split=1 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=119 drat_bytes=0 drat_time=0.0 time=0.01 status=COVER witness=2:0,3:1,5:1,7:3,11:1,13:2,17:9,19:5,23:10,29:27,31:29,37:35,41:39,43:41 wall=0.0
+RESULT n=47 q=3 nprimes=14 sym budget=500 cubes=10 split=4 empty=0 cap=2 drat=3 unsat_nodrat=0 maxconf=155 drat_bytes=5005 drat_time=0.09 time=0.12 status=COVER witness=3:0,5:0,7:1,11:4,13:2,17:14,19:13,23:11,29:17,31:16,37:7,41:38,43:23,47:19 wall=0.2
+RESULT n=48 q=3 nprimes=14 sym budget=500 cubes=10 split=4 empty=0 cap=2 drat=3 unsat_nodrat=0 maxconf=155 drat_bytes=5005 drat_time=0.08 time=0.12 status=COVER witness=3:0,5:0,7:1,11:4,13:2,17:14,19:13,23:11,29:17,31:16,37:7,41:38,43:23,47:19 wall=0.2
+RESULT n=49 q=3 nprimes=14 sym budget=500 cubes=248 split=28 empty=0 cap=142 drat=77 unsat_nodrat=0 maxconf=447 drat_bytes=160598 drat_time=1.97 time=2.29 status=COVER witness=3:1,5:1,7:2,11:5,13:3,17:15,19:14,23:12,29:18,31:17,37:8,41:39,43:24,47:20 wall=2.3
+RESULT n=50 q=3 nprimes=14 sym budget=500 cubes=358 split=38 empty=0 cap=204 drat=116 unsat_nodrat=0 maxconf=484 drat_bytes=206299 drat_time=3.19 time=3.65 status=NOCOVER wall=3.7
+RESULT n=50 q=2 nprimes=15 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.01 status=COVER witness=2:1,3:2,5:4,7:6,11:10,13:12,17:16,19:18,23:22,29:28,31:30,37:36,41:40,43:42,47:46 wall=0.0
+RESULT n=51 q=3 nprimes=14 sym budget=500 cubes=314 split=34 empty=0 cap=198 drat=82 unsat_nodrat=0 maxconf=484 drat_bytes=146641 drat_time=2.04 time=2.39 status=NOCOVER wall=2.4
+RESULT n=51 q=2 nprimes=15 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.01 status=COVER witness=2:1,3:2,5:4,7:6,11:10,13:12,17:16,19:18,23:22,29:28,31:30,37:36,41:40,43:42,47:46 wall=0.0
+RESULT n=52 q=3 nprimes=14 sym budget=500 cubes=259 split=29 empty=0 cap=168 drat=62 unsat_nodrat=0 maxconf=495 drat_bytes=136077 drat_time=1.64 time=1.93 status=NOCOVER wall=2.0
+RESULT n=52 q=2 nprimes=15 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=32 drat_bytes=0 drat_time=0.0 time=0.01 status=COVER witness=2:1,3:1,5:1,7:1,11:3,13:12,17:1,19:2,23:1,29:1,31:1,37:20,41:1,43:1,47:1 wall=0.0
+RESULT n=53 q=3 nprimes=15 sym budget=500 cubes=1305 split=113 empty=0 cap=740 drat=452 unsat_nodrat=0 maxconf=496 drat_bytes=1298047 drat_time=11.63 time=13.36 status=NOCOVER wall=13.4
+RESULT n=53 q=2 nprimes=16 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.01 status=COVER witness=2:1,3:2,5:4,7:6,11:10,13:12,17:16,19:18,23:22,29:28,31:30,37:36,41:40,43:42,47:46,53:52 wall=0.0
+RESULT n=54 q=3 nprimes=15 sym budget=500 cubes=1125 split=99 empty=0 cap=560 drat=466 unsat_nodrat=0 maxconf=502 drat_bytes=1420151 drat_time=11.65 time=13.41 status=NOCOVER wall=13.4
+RESULT n=54 q=2 nprimes=16 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.01 status=COVER witness=2:1,3:2,5:4,7:6,11:10,13:12,17:16,19:18,23:22,29:28,31:30,37:36,41:40,43:42,47:46,53:52 wall=0.0
+RESULT n=55 q=3 nprimes=15 sym budget=500 cubes=1022 split=92 empty=0 cap=536 drat=394 unsat_nodrat=0 maxconf=480 drat_bytes=1027741 drat_time=9.84 time=11.39 status=NOCOVER wall=11.4
+RESULT n=55 q=2 nprimes=16 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.01 status=COVER witness=2:1,3:2,5:4,7:6,11:10,13:12,17:16,19:18,23:22,29:28,31:30,37:36,41:40,43:42,47:46,53:52 wall=0.0
+RESULT n=56 q=3 nprimes=15 sym budget=500 cubes=796 split=74 empty=0 cap=404 drat=318 unsat_nodrat=0 maxconf=489 drat_bytes=868202 drat_time=8.0 time=9.28 status=NOCOVER wall=9.3
+RESULT n=56 q=2 nprimes=16 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.01 status=COVER witness=2:1,3:2,5:4,7:6,11:10,13:12,17:16,19:18,23:22,29:28,31:30,37:36,41:40,43:42,47:46,53:52 wall=0.0
+RESULT n=57 q=3 nprimes=15 sym budget=500 cubes=620 split=60 empty=0 cap=288 drat=272 unsat_nodrat=0 maxconf=455 drat_bytes=616753 drat_time=7.0 time=8.12 status=NOCOVER wall=8.1
+RESULT n=57 q=2 nprimes=16 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.01 status=COVER witness=2:1,3:2,5:4,7:6,11:10,13:12,17:16,19:18,23:22,29:28,31:30,37:36,41:40,43:42,47:46,53:52 wall=0.0
+RESULT n=58 q=3 nprimes=15 sym budget=500 cubes=570 split=56 empty=0 cap=295 drat=219 unsat_nodrat=0 maxconf=496 drat_bytes=616302 drat_time=5.7 time=6.65 status=NOCOVER wall=6.7
+RESULT n=58 q=2 nprimes=16 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=22 drat_bytes=0 drat_time=0.0 time=0.01 status=COVER witness=2:1,3:1,5:1,7:2,11:2,13:1,17:1,19:12,23:20,29:3,31:8,37:1,41:1,43:1,47:1,53:1 wall=0.0
+RESULT n=59 q=5 nprimes=15 sym budget=500 cubes=4 split=1 empty=0 cap=3 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.01 status=NOCOVER wall=0.0
+RESULT n=59 q=3 nprimes=16 sym budget=500 cubes=4787 split=359 empty=0 cap=2693 drat=1735 unsat_nodrat=0 maxconf=498 drat_bytes=4370368 drat_time=44.16 time=50.72 status=NOCOVER wall=50.7
+RESULT n=59 q=2 nprimes=17 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.01 status=COVER witness=2:1,3:2,5:4,7:6,11:10,13:12,17:16,19:18,23:22,29:28,31:30,37:36,41:40,43:42,47:46,53:52,59:58 wall=0.0
+RESULT n=60 q=5 nprimes=15 sym budget=500 cubes=4 split=1 empty=0 cap=3 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.01 status=NOCOVER wall=0.0
+RESULT n=60 q=3 nprimes=16 sym budget=500 cubes=4509 split=343 empty=0 cap=2329 drat=1837 unsat_nodrat=0 maxconf=494 drat_bytes=5026555 drat_time=44.79 time=51.78 status=NOCOVER wall=51.8
+RESULT n=60 q=2 nprimes=17 sym budget=500 cubes=1 split=0 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=262 drat_bytes=0 drat_time=0.0 time=0.01 status=COVER witness=2:1,3:1,5:3,7:1,11:1,13:6,17:9,19:1,23:8,29:1,31:24,37:1,41:1,43:1,47:1,53:2,59:14 wall=0.0
+RESULT n=61 q=5 nprimes=16 sym budget=500 cubes=4 split=1 empty=0 cap=3 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.01 status=NOCOVER wall=0.0
+RESULT n=61 q=3 nprimes=17 sym budget=500 cubes=1552 split=93 empty=0 cap=908 drat=550 unsat_nodrat=0 maxconf=504 drat_bytes=1176523 drat_time=13.3 time=15.05 status=COVER witness=3:0,5:0,7:1,11:4,13:2,17:15,19:0,23:11,29:23,31:16,37:7,41:17,43:13,47:14,53:31,59:46,61:53 wall=15.1
+RESULT n=62 q=5 nprimes=16 sym budget=500 cubes=4 split=1 empty=0 cap=3 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.01 status=NOCOVER wall=0.1
+RESULT n=62 q=3 nprimes=17 sym budget=500 cubes=1624 split=106 empty=0 cap=856 drat=661 unsat_nodrat=0 maxconf=497 drat_bytes=1551691 drat_time=15.04 time=17.17 status=COVER witness=3:0,5:0,7:3,11:1,13:6,17:11,19:3,23:3,29:8,31:13,37:16,41:2,43:4,47:14,53:7,59:29,61:46 wall=17.2
+RESULT n=63 q=5 nprimes=16 sym budget=500 cubes=4 split=1 empty=0 cap=3 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.01 status=NOCOVER wall=0.0
+RESULT n=63 q=3 nprimes=17 sym budget=500 cubes=1624 split=106 empty=0 cap=856 drat=661 unsat_nodrat=0 maxconf=497 drat_bytes=1551691 drat_time=15.92 time=18.23 status=COVER witness=3:0,5:0,7:3,11:1,13:6,17:11,19:3,23:3,29:8,31:13,37:16,41:2,43:4,47:14,53:7,59:29,61:46 wall=18.3
+RESULT n=64 q=5 nprimes=16 sym budget=500 cubes=4 split=1 empty=0 cap=3 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.01 status=NOCOVER wall=0.0
+RESULT n=64 q=3 nprimes=17 sym budget=500 cubes=5069 split=322 empty=0 cap=2838 drat=1908 unsat_nodrat=0 maxconf=508 drat_bytes=4186811 drat_time=43.0 time=49.31 status=COVER witness=3:0,5:2,7:1,11:2,13:1,17:4,19:6,23:3,29:5,31:10,37:19,41:20,43:16,47:11,53:23,59:28,61:31 wall=49.3
+RESULT n=65 q=5 nprimes=16 sym budget=500 cubes=4 split=1 empty=0 cap=3 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.01 status=NOCOVER wall=0.0
+RESULT n=65 q=3 nprimes=17 sym budget=500 cubes=15639 split=1006 empty=0 cap=8645 drat=5987 unsat_nodrat=0 maxconf=513 drat_bytes=13989476 drat_time=146.29 time=168.90 status=COVER witness=3:1,5:3,7:2,11:3,13:2,17:5,19:7,23:4,29:6,31:11,37:20,41:21,43:17,47:12,53:24,59:29,61:32 wall=168.9
+RESULT n=66 q=5 nprimes=16 sym budget=500 cubes=4 split=1 empty=0 cap=3 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.01 status=NOCOVER wall=0.0
+RESULT n=66 q=5 nprimes=16 sym budget=500 cubes=4 split=1 empty=0 cap=3 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.01 status=NOCOVER wall=0.0
+RESULT n=66 q=3 nprimes=17 sym budget=500 cubes=14478 split=948 empty=0 cap=8006 drat=5524 unsat_nodrat=0 maxconf=513 drat_bytes=13597045 drat_time=137.05 time=158.88 status=NOCOVER wall=158.9
+RESULT n=66 q=2 nprimes=18 sym budget=500 cubes=3 split=2 empty=0 cap=0 drat=0 unsat_nodrat=0 maxconf=84 drat_bytes=0 drat_time=0.0 time=0.02 status=COVER witness=2:0,3:0,5:1,7:5,11:3,13:4,17:2,19:4,23:13,29:7,31:29,37:35,41:37,43:41,47:43,53:49,59:55,61:59 wall=0.1
+RESULT n=67 q=5 nprimes=17 sym budget=500 cubes=4 split=1 empty=0 cap=3 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.01 status=NOCOVER wall=0.0
+RESULT n=67 q=3 nprimes=18 sym budget=500 cubes=2185 split=123 empty=0 cap=1235 drat=0 unsat_nodrat=826 maxconf=498 drat_bytes=0 drat_time=0.0 time=1.59 status=COVER witness=3:0,5:0,7:1,11:1,13:7,17:11,19:0,23:3,29:2,31:13,37:16,41:17,43:4,47:14,53:52,59:37,61:32,67:41 wall=1.6
+RESULT n=68 q=5 nprimes=17 sym budget=500 cubes=4 split=1 empty=0 cap=3 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.01 status=NOCOVER wall=0.0
+RESULT n=68 q=3 nprimes=18 sym budget=500 cubes=1769 split=106 empty=0 cap=1069 drat=0 unsat_nodrat=593 maxconf=498 drat_bytes=0 drat_time=0.0 time=1.37 status=COVER witness=3:0,5:0,7:1,11:4,13:2,17:15,19:0,23:11,29:23,31:0,37:16,41:17,43:13,47:14,53:44,59:46,61:7,67:47 wall=1.4
+RESULT n=69 q=5 nprimes=17 sym budget=500 cubes=4 split=1 empty=0 cap=3 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.01 status=NOCOVER wall=0.0
+RESULT n=69 q=3 nprimes=18 sym budget=500 cubes=1769 split=106 empty=0 cap=1069 drat=0 unsat_nodrat=593 maxconf=498 drat_bytes=0 drat_time=0.0 time=1.36 status=COVER witness=3:0,5:0,7:1,11:4,13:2,17:15,19:0,23:11,29:23,31:0,37:16,41:17,43:13,47:14,53:44,59:46,61:7,67:47 wall=1.4
+RESULT n=70 q=5 nprimes=17 sym budget=500 cubes=4 split=1 empty=0 cap=3 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.01 status=NOCOVER wall=0.0
+RESULT n=70 q=3 nprimes=18 sym budget=500 cubes=1769 split=106 empty=0 cap=1069 drat=0 unsat_nodrat=593 maxconf=498 drat_bytes=0 drat_time=0.0 time=1.34 status=COVER witness=3:0,5:0,7:1,11:4,13:2,17:15,19:0,23:11,29:23,31:0,37:16,41:17,43:13,47:14,53:44,59:46,61:7,67:47 wall=1.4
+RESULT n=71 q=5 nprimes=18 sym budget=500 cubes=4 split=1 empty=0 cap=3 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.01 status=NOCOVER wall=0.0
+RESULT n=71 q=3 nprimes=19 sym budget=500 cubes=3498 split=172 empty=0 cap=2132 drat=0 unsat_nodrat=1193 maxconf=502 drat_bytes=0 drat_time=0.0 time=2.30 status=COVER witness=3:0,5:0,7:0,11:4,13:6,17:0,19:3,23:15,29:23,31:0,37:16,41:2,43:1,47:0,53:11,59:8,61:46,67:13,71:29 wall=2.3
+RESULT n=72 q=5 nprimes=18 sym budget=500 cubes=4 split=1 empty=0 cap=3 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.02 status=NOCOVER wall=0.1
+RESULT n=72 q=3 nprimes=19 sym budget=500 cubes=3498 split=172 empty=0 cap=2132 drat=0 unsat_nodrat=1193 maxconf=502 drat_bytes=0 drat_time=0.0 time=2.27 status=COVER witness=3:0,5:0,7:0,11:4,13:6,17:0,19:3,23:15,29:23,31:0,37:16,41:2,43:1,47:0,53:11,59:8,61:46,67:13,71:29 wall=2.3
+RESULT n=73 q=5 nprimes=19 sym budget=500 cubes=4 split=1 empty=0 cap=3 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.01 status=NOCOVER wall=0.0
+RESULT n=73 q=3 nprimes=20 sym budget=500 cubes=9816 split=377 empty=0 cap=4848 drat=0 unsat_nodrat=4590 maxconf=502 drat_bytes=0 drat_time=0.0 time=6.93 status=COVER witness=3:0,5:0,7:0,11:0,13:6,17:13,19:4,23:6,29:17,31:0,37:34,41:2,43:16,47:26,53:41,59:8,61:53,67:1,71:37,73:38 wall=7.0
+RESULT n=74 q=5 nprimes=19 sym budget=500 cubes=4 split=1 empty=0 cap=3 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.02 status=NOCOVER wall=0.0
+RESULT n=74 q=3 nprimes=20 sym budget=500 cubes=5675 split=226 empty=0 cap=1728 drat=0 unsat_nodrat=3720 maxconf=502 drat_bytes=0 drat_time=0.0 time=5.65 status=COVER witness=3:0,5:0,7:0,11:0,13:6,17:13,19:4,23:6,29:17,31:0,37:0,41:2,43:16,47:26,53:38,59:8,61:41,67:1,71:34,73:53 wall=5.7
+RESULT n=75 q=5 nprimes=19 sym budget=500 cubes=4 split=1 empty=0 cap=3 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.01 status=NOCOVER wall=0.0
+RESULT n=75 q=3 nprimes=20 sym budget=500 cubes=5675 split=226 empty=0 cap=1728 drat=0 unsat_nodrat=3720 maxconf=502 drat_bytes=0 drat_time=0.0 time=5.66 status=COVER witness=3:0,5:0,7:0,11:0,13:6,17:13,19:4,23:6,29:17,31:0,37:0,41:2,43:16,47:26,53:38,59:8,61:41,67:1,71:34,73:53 wall=5.7
+RESULT n=76 q=5 nprimes=19 sym budget=500 cubes=4 split=1 empty=0 cap=3 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.01 status=NOCOVER wall=0.0
+RESULT n=76 q=3 nprimes=20 sym budget=500 cubes=7756 split=345 empty=0 cap=3743 drat=0 unsat_nodrat=3667 maxconf=501 drat_bytes=0 drat_time=0.0 time=6.82 status=COVER witness=3:0,5:0,7:0,11:4,13:6,17:0,19:3,23:0,29:9,31:0,37:16,41:11,43:1,47:29,53:8,59:47,61:13,67:43,71:2,73:64 wall=6.9
+RESULT n=77 q=5 nprimes=19 sym budget=500 cubes=4 split=1 empty=0 cap=3 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.01 status=NOCOVER wall=0.0
+RESULT n=77 q=3 nprimes=20 sym budget=500 cubes=7756 split=345 empty=0 cap=3743 drat=0 unsat_nodrat=3667 maxconf=501 drat_bytes=0 drat_time=0.0 time=6.77 status=COVER witness=3:0,5:0,7:0,11:4,13:6,17:0,19:3,23:0,29:9,31:0,37:16,41:11,43:1,47:29,53:8,59:47,61:13,67:43,71:2,73:64 wall=6.8
+RESULT n=78 q=5 nprimes=19 sym budget=500 cubes=4 split=1 empty=0 cap=3 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.01 status=NOCOVER wall=0.0
+RESULT n=78 q=3 nprimes=20 sym budget=500 cubes=7756 split=345 empty=0 cap=3743 drat=0 unsat_nodrat=3667 maxconf=501 drat_bytes=0 drat_time=0.0 time=6.75 status=COVER witness=3:0,5:0,7:0,11:4,13:6,17:0,19:3,23:0,29:9,31:0,37:16,41:11,43:1,47:29,53:8,59:47,61:13,67:43,71:2,73:64 wall=6.8
+RESULT n=79 q=5 nprimes=20 sym budget=500 cubes=4 split=1 empty=0 cap=3 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.02 status=NOCOVER wall=0.1
+RESULT n=79 q=3 nprimes=21 sym budget=500 cubes=22672 split=783 empty=0 cap=8938 drat=0 unsat_nodrat=12950 maxconf=504 drat_bytes=0 drat_time=0.0 time=19.43 status=COVER witness=3:0,5:0,7:0,11:0,13:6,17:13,19:4,23:6,29:9,31:0,37:0,41:2,43:16,47:26,53:46,59:17,61:53,67:1,71:8,73:34,79:41 wall=19.5
+RESULT n=80 q=5 nprimes=20 sym budget=500 cubes=11 split=2 empty=0 cap=9 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.03 status=NOCOVER wall=0.1
+RESULT n=80 q=3 nprimes=21 sym budget=500 cubes=22672 split=783 empty=0 cap=8938 drat=0 unsat_nodrat=12950 maxconf=504 drat_bytes=0 drat_time=0.0 time=19.65 status=COVER witness=3:0,5:0,7:0,11:0,13:6,17:13,19:4,23:6,29:9,31:0,37:0,41:2,43:16,47:26,53:46,59:17,61:53,67:1,71:8,73:34,79:41 wall=19.7
+RESULT n=81 q=5 nprimes=20 sym budget=500 cubes=4 split=1 empty=0 cap=3 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.02 status=NOCOVER wall=0.0
+RESULT n=81 q=3 nprimes=21 sym budget=500 cubes=22672 split=783 empty=0 cap=8938 drat=0 unsat_nodrat=12950 maxconf=504 drat_bytes=0 drat_time=0.0 time=19.84 status=COVER witness=3:0,5:0,7:0,11:0,13:6,17:13,19:4,23:6,29:9,31:0,37:0,41:2,43:16,47:26,53:46,59:17,61:53,67:1,71:8,73:34,79:41 wall=19.9
+RESULT n=82 q=5 nprimes=20 sym budget=500 cubes=4 split=1 empty=0 cap=3 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.02 status=NOCOVER wall=0.1
+RESULT n=82 q=3 nprimes=21 sym budget=500 cubes=13821 split=543 empty=0 cap=8248 drat=0 unsat_nodrat=5029 maxconf=512 drat_bytes=0 drat_time=0.0 time=10.15 status=COVER witness=3:0,5:0,7:0,11:1,13:6,17:13,19:3,23:6,29:4,31:6,37:16,41:2,43:31,47:26,53:8,59:17,61:44,67:38,71:11,73:46,79:59 wall=10.2
+RESULT n=83 q=5 nprimes=21 sym budget=500 cubes=4 split=1 empty=0 cap=3 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.02 status=NOCOVER wall=0.1
+RESULT n=83 q=3 nprimes=22 sym budget=500 cubes=36889 split=1255 empty=0 cap=19568 drat=0 unsat_nodrat=16065 maxconf=510 drat_bytes=0 drat_time=0.0 time=29.56 status=COVER witness=3:0,5:0,7:0,11:0,13:4,17:13,19:0,23:0,29:0,31:6,37:34,41:26,43:31,47:32,53:8,59:0,61:1,67:16,71:2,73:53,79:52,83:41 wall=29.6
+RESULT n=84 q=5 nprimes=21 sym budget=500 cubes=4 split=1 empty=0 cap=3 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.02 status=NOCOVER wall=0.1
+RESULT n=84 q=3 nprimes=22 sym budget=500 cubes=36889 split=1255 empty=0 cap=19568 drat=0 unsat_nodrat=16065 maxconf=510 drat_bytes=0 drat_time=0.0 time=29.47 status=COVER witness=3:0,5:0,7:0,11:0,13:4,17:13,19:0,23:0,29:0,31:6,37:34,41:26,43:31,47:32,53:8,59:0,61:1,67:16,71:2,73:53,79:52,83:41 wall=29.5
+RESULT n=85 q=5 nprimes=21 sym budget=500 cubes=11 split=2 empty=0 cap=9 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.03 status=NOCOVER wall=0.1
+RESULT n=85 q=3 nprimes=22 sym budget=500 cubes=36889 split=1255 empty=0 cap=19568 drat=0 unsat_nodrat=16065 maxconf=510 drat_bytes=0 drat_time=0.0 time=29.57 status=COVER witness=3:0,5:0,7:0,11:0,13:4,17:13,19:0,23:0,29:0,31:6,37:34,41:26,43:31,47:32,53:8,59:0,61:1,67:16,71:2,73:53,79:52,83:41 wall=29.6
+RESULT n=86 q=5 nprimes=21 sym budget=500 cubes=18 split=3 empty=0 cap=15 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.04 status=NOCOVER wall=0.1
+RESULT n=86 q=3 nprimes=22 sym budget=500 cubes=60669 split=1957 empty=0 cap=34219 drat=0 unsat_nodrat=24492 maxconf=506 drat_bytes=0 drat_time=0.0 time=43.97 status=COVER witness=3:0,5:0,7:0,11:0,13:8,17:12,19:7,23:13,29:9,31:6,37:16,41:17,43:31,47:32,53:23,59:2,61:1,67:4,71:52,73:19,79:41,83:43 wall=44.0
+RESULT n=87 q=5 nprimes=21 sym budget=500 cubes=18 split=3 empty=0 cap=15 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.04 status=NOCOVER wall=0.1
+RESULT n=87 q=3 nprimes=22 sym budget=500 cubes=60669 split=1957 empty=0 cap=34219 drat=0 unsat_nodrat=24492 maxconf=506 drat_bytes=0 drat_time=0.0 time=39.63 status=COVER witness=3:0,5:0,7:0,11:0,13:8,17:12,19:7,23:13,29:9,31:6,37:16,41:17,43:31,47:32,53:23,59:2,61:1,67:4,71:52,73:19,79:41,83:43 wall=39.7
+RESULT n=88 q=5 nprimes=21 sym budget=500 cubes=18 split=3 empty=0 cap=15 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.04 status=NOCOVER wall=0.1
+RESULT n=88 q=3 nprimes=22 sym budget=500 cubes=60669 split=1957 empty=0 cap=34219 drat=0 unsat_nodrat=24492 maxconf=506 drat_bytes=0 drat_time=0.0 time=41.47 status=COVER witness=3:0,5:0,7:0,11:0,13:8,17:12,19:7,23:13,29:9,31:6,37:16,41:17,43:31,47:32,53:23,59:2,61:1,67:4,71:52,73:19,79:41,83:43 wall=41.5
+RESULT n=89 q=5 nprimes=22 sym budget=500 cubes=25 split=4 empty=0 cap=21 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.06 status=NOCOVER wall=0.1
+RESULT n=89 q=5 nprimes=22 sym budget=500 cubes=25 split=4 empty=0 cap=21 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.05 status=NOCOVER wall=0.1
+RESULT n=89 q=3 nprimes=23 sym budget=500 cubes=108464 split=3417 empty=0 cap=76901 drat=0 unsat_nodrat=28145 maxconf=505 drat_bytes=0 drat_time=0.0 time=61.38 status=COVER witness=3:0,5:0,7:0,11:0,13:6,17:0,19:4,23:7,29:2,31:12,37:9,41:38,43:16,47:26,53:29,59:8,61:1,67:47,71:64,73:13,79:37,83:52,89:41 wall=61.4
+RESULT n=90 q=5 nprimes=22 sym budget=500 cubes=25 split=4 empty=0 cap=19 drat=2 unsat_nodrat=0 maxconf=391 drat_bytes=69883 drat_time=0.07 time=0.16 status=NOCOVER wall=0.2
+RESULT n=90 q=3 nprimes=23 sym budget=500 cubes=108464 split=3417 empty=0 cap=76901 drat=0 unsat_nodrat=28145 maxconf=505 drat_bytes=0 drat_time=0.0 time=61.06 status=COVER witness=3:0,5:0,7:0,11:0,13:6,17:0,19:4,23:7,29:2,31:12,37:9,41:38,43:16,47:26,53:29,59:8,61:1,67:47,71:64,73:13,79:37,83:52,89:41 wall=61.1
+RESULT n=91 q=5 nprimes=22 sym budget=500 cubes=25 split=4 empty=0 cap=21 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.06 status=NOCOVER wall=0.1
+RESULT n=91 q=3 nprimes=23 sym budget=500 cubes=108464 split=3417 empty=0 cap=76901 drat=0 unsat_nodrat=28145 maxconf=505 drat_bytes=0 drat_time=0.0 time=60.65 status=COVER witness=3:0,5:0,7:0,11:0,13:6,17:0,19:4,23:7,29:2,31:12,37:9,41:38,43:16,47:26,53:29,59:8,61:1,67:47,71:64,73:13,79:37,83:52,89:41 wall=60.7
+RESULT n=92 q=5 nprimes=22 sym budget=500 cubes=25 split=4 empty=0 cap=21 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.06 status=NOCOVER wall=0.1
+RESULT n=92 q=3 nprimes=23 sym budget=500 cubes=164428 split=5036 empty=0 cap=115629 drat=0 unsat_nodrat=43762 maxconf=507 drat_bytes=0 drat_time=0.0 time=92.68 status=COVER witness=3:0,5:0,7:0,11:0,13:8,17:2,19:13,23:18,29:9,31:6,37:9,41:17,43:16,47:29,53:26,59:23,61:31,67:4,71:43,73:1,79:52,83:61,89:62 wall=92.7
+RESULT n=93 q=5 nprimes=22 sym budget=500 cubes=25 split=4 empty=0 cap=21 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.07 status=NOCOVER wall=0.1
+RESULT n=93 q=5 nprimes=22 sym budget=500 cubes=25 split=4 empty=0 cap=21 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.06 status=NOCOVER wall=0.1
+RESULT n=93 q=3 nprimes=23 sym budget=3000 cubes=3308 split=116 empty=0 cap=1106 drat=0 unsat_nodrat=2085 maxconf=2969 drat_bytes=0 drat_time=0.0 time=10.08 status=COVER witness=3:2,5:2,7:3,11:10,13:7,17:13,19:6,23:15,29:20,31:28,37:14,41:19,43:36,47:1,53:16,59:34,61:9,67:55,71:4,73:18,79:39,83:40,89:58 wall=10.1
+RESULT n=94 q=5 nprimes=22 sym budget=500 cubes=25 split=4 empty=0 cap=21 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.06 status=NOCOVER wall=0.1
+RESULT n=94 q=3 nprimes=23 sym budget=3000 cubes=458 split=27 empty=0 cap=217 drat=0 unsat_nodrat=213 maxconf=2790 drat_bytes=0 drat_time=0.0 time=1.91 status=COVER witness=3:0,5:2,7:3,11:10,13:1,17:10,19:11,23:5,29:12,31:19,37:9,41:23,43:13,47:8,53:35,59:26,61:25,67:4,71:20,73:16,79:34,83:29,89:58 wall=1.9
+RESULT n=95 q=5 nprimes=22 sym budget=500 cubes=18 split=3 empty=0 cap=15 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.05 status=NOCOVER wall=0.1
+RESULT n=95 q=3 nprimes=23 sym budget=3000 cubes=1275 split=54 empty=0 cap=403 drat=0 unsat_nodrat=817 maxconf=2986 drat_bytes=0 drat_time=0.0 time=5.27 status=COVER witness=3:0,5:2,7:3,11:10,13:1,17:10,19:11,23:5,29:0,31:19,37:9,41:23,43:13,47:8,53:35,59:26,61:25,67:4,71:20,73:16,79:70,83:34,89:41 wall=5.3
+RESULT n=96 q=5 nprimes=22 sym budget=500 cubes=25 split=4 empty=0 cap=21 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.08 status=NOCOVER wall=0.1
+RESULT n=96 q=3 nprimes=23 sym budget=3000 cubes=1130 split=49 empty=0 cap=526 drat=0 unsat_nodrat=554 maxconf=2913 drat_bytes=0 drat_time=0.0 time=4.29 status=COVER witness=3:2,5:2,7:3,11:10,13:7,17:13,19:1,23:15,29:5,31:18,37:14,41:28,43:5,47:13,53:25,59:16,61:9,67:55,71:19,73:6,79:40,83:36,89:4 wall=4.3
+RESULT n=97 q=5 nprimes=23 sym budget=500 cubes=69 split=8 empty=0 cap=61 drat=0 unsat_nodrat=0 maxconf=0 drat_bytes=0 drat_time=0.0 time=0.15 status=NOCOVER wall=0.2
+RESULT n=97 q=3 nprimes=24 sym budget=3000 cubes=4583 split=158 empty=0 cap=2478 drat=0 unsat_nodrat=1946 maxconf=2980 drat_bytes=0 drat_time=0.0 time=13.50 status=COVER witness=3:0,5:2,7:3,11:10,13:7,17:6,19:15,23:3,29:12,31:13,37:19,41:14,43:28,47:11,53:35,59:5,61:25,67:1,71:8,73:16,79:4,83:61,89:29,97:50 wall=13.5
+RESULT n=98 q=5 nprimes=23 sym budget=500 cubes=47 split=6 empty=0 cap=35 drat=6 unsat_nodrat=0 maxconf=453 drat_bytes=276938 drat_time=0.22 time=0.46 status=NOCOVER wall=0.5
+RESULT n=98 q=3 nprimes=24 sym budget=3000 cubes=4583 split=158 empty=0 cap=2478 drat=0 unsat_nodrat=1946 maxconf=2980 drat_bytes=0 drat_time=0.0 time=14.08 status=COVER witness=3:0,5:2,7:3,11:10,13:7,17:6,19:15,23:3,29:12,31:13,37:19,41:14,43:28,47:11,53:35,59:5,61:25,67:1,71:8,73:16,79:4,83:61,89:29,97:50 wall=14.1
+RESULT n=99 q=5 nprimes=23 sym budget=500 cubes=36 split=5 empty=0 cap=26 drat=5 unsat_nodrat=0 maxconf=467 drat_bytes=189782 drat_time=0.16 time=0.35 status=NOCOVER wall=0.4
+RESULT n=99 q=3 nprimes=24 sym budget=3000 cubes=6161 split=200 empty=0 cap=3600 drat=0 unsat_nodrat=2360 maxconf=2954 drat_bytes=0 drat_time=0.0 time=14.68 status=COVER witness=3:2,5:2,7:3,11:10,13:7,17:13,19:17,23:15,29:11,31:18,37:14,41:19,43:5,47:28,53:25,59:4,61:9,67:39,71:25,73:6,79:34,83:16,89:1,97:58 wall=14.7
+RESULT n=100 q=5 nprimes=23 sym budget=500 cubes=25 split=4 empty=0 cap=18 drat=3 unsat_nodrat=0 maxconf=467 drat_bytes=184626 drat_time=0.11 time=0.24 status=NOCOVER wall=0.3
+FINDTIMEOUT n=100 q=3
+RESULT n=101 q=5 nprimes=24 sym budget=500 cubes=104 split=11 empty=0 cap=89 drat=4 unsat_nodrat=0 maxconf=427 drat_bytes=137583 drat_time=0.15 time=0.44 status=NOCOVER wall=0.5
+RESULT n=101 q=3 nprimes=25 sym budget=3000 cubes=13720 split=420 empty=0 cap=7557 drat=0 unsat_nodrat=5742 maxconf=2988 drat_bytes=0 drat_time=0.0 time=37.58 status=COVER witness=3:0,5:2,7:3,11:10,13:7,17:4,19:15,23:3,29:12,31:13,37:19,41:23,43:28,47:14,53:5,59:29,61:25,67:16,71:8,73:1,79:68,83:35,89:11,97:50,101:40 wall=37.6
+RESULT n=102 q=5 nprimes=24 sym budget=500 cubes=91 split=10 empty=0 cap=77 drat=4 unsat_nodrat=0 maxconf=427 drat_bytes=66811 drat_time=0.14 time=0.38 status=NOCOVER wall=0.4
+RESULT n=102 q=3 nprimes=25 sym budget=3000 cubes=3418 split=103 empty=0 cap=2652 drat=0 unsat_nodrat=662 maxconf=2974 drat_bytes=0 drat_time=0.0 time=4.55 status=COVER witness=3:2,5:2,7:3,11:10,13:7,17:0,19:1,23:15,29:6,31:7,37:18,41:8,43:36,47:13,53:28,59:19,61:30,67:63,71:4,73:40,79:9,83:16,89:25,97:70,101:48 wall=4.6
+RESULT n=103 q=5 nprimes=25 sym budget=500 cubes=257 split=24 empty=0 cap=232 drat=1 unsat_nodrat=0 maxconf=305 drat_bytes=63661 drat_time=0.03 time=0.41 status=NOCOVER wall=0.4
+RESULT n=103 q=3 nprimes=26 sym budget=3000 cubes=25894 split=686 empty=0 cap=19112 drat=0 unsat_nodrat=6095 maxconf=2997 drat_bytes=0 drat_time=0.0 time=37.77 status=COVER witness=3:0,5:2,7:3,11:10,13:7,17:0,19:4,23:3,29:13,31:25,37:16,41:14,43:40,47:44,53:50,59:11,61:28,67:19,71:8,73:1,79:29,83:5,89:35,97:58,101:64,103:41 wall=37.8
+RESULT n=104 q=5 nprimes=25 sym budget=500 cubes=290 split=27 empty=0 cap=260 drat=3 unsat_nodrat=0 maxconf=453 drat_bytes=172874 drat_time=0.09 time=0.57 status=NOCOVER wall=0.6
+RESULT n=104 q=3 nprimes=26 sym budget=3000 cubes=15798 split=423 empty=0 cap=8343 drat=0 unsat_nodrat=7031 maxconf=3000 drat_bytes=0 drat_time=0.0 time=38.08 status=COVER witness=3:0,5:2,7:3,11:10,13:7,17:0,19:4,23:12,29:26,31:25,37:13,41:29,43:40,47:44,53:11,59:41,61:28,67:19,71:8,73:1,79:16,83:5,89:14,97:49,101:71,103:53 wall=38.1
+RESULT n=105 q=5 nprimes=25 sym budget=500 cubes=299 split=28 empty=0 cap=266 drat=5 unsat_nodrat=0 maxconf=453 drat_bytes=273033 drat_time=0.17 time=0.76 status=NOCOVER wall=0.8
+FINDTIMEOUT n=105 q=3
+RESULT n=106 q=5 nprimes=25 sym budget=500 cubes=240 split=23 empty=0 cap=211 drat=6 unsat_nodrat=0 maxconf=473 drat_bytes=407685 drat_time=0.21 time=0.78 status=NOCOVER wall=0.8
+RESULT n=106 q=3 nprimes=26 sym budget=3000 cubes=11770 split=316 empty=0 cap=5967 drat=0 unsat_nodrat=5486 maxconf=2994 drat_bytes=0 drat_time=0.0 time=31.22 status=COVER witness=3:0,5:4,7:4,11:4,13:7,17:6,19:4,23:4,29:13,31:0,37:28,41:17,43:0,47:35,53:2,59:47,61:16,67:1,71:5,73:10,79:22,83:52,89:8,97:41,101:38,103:56 wall=31.3
+RESULT n=107 q=5 nprimes=26 sym budget=500 cubes=568 split=49 empty=0 cap=513 drat=6 unsat_nodrat=0 maxconf=362 drat_bytes=391615 drat_time=0.23 time=1.28 status=NOCOVER wall=1.3
+RESULT n=107 q=3 nprimes=27 sym budget=3000 cubes=11898 split=319 empty=0 cap=8194 drat=0 unsat_nodrat=3384 maxconf=2988 drat_bytes=0 drat_time=0.0 time=25.42 status=COVER witness=3:0,5:2,7:3,11:10,13:7,17:0,19:13,23:12,29:26,31:29,37:19,41:23,43:40,47:14,53:0,59:44,61:25,67:4,71:8,73:1,79:16,83:5,89:11,97:41,101:50,103:28,107:49 wall=25.5
+RESULT n=108 q=5 nprimes=26 sym budget=500 cubes=728 split=61 empty=0 cap=659 drat=8 unsat_nodrat=0 maxconf=464 drat_bytes=315087 drat_time=0.27 time=1.49 status=NOCOVER wall=1.5
+RESULT n=108 q=3 nprimes=27 sym budget=3000 cubes=14500 split=337 empty=0 cap=7338 drat=0 unsat_nodrat=6824 maxconf=3001 drat_bytes=0 drat_time=0.0 time=30.02 status=COVER witness=3:2,5:4,7:4,11:4,13:7,17:6,19:7,23:8,29:13,31:12,37:36,41:14,43:8,47:16,53:22,59:28,61:21,67:30,71:58,73:3,79:27,83:10,89:1,97:66,101:61,103:52,107:78 wall=30.1
+RESULT n=109 q=5 nprimes=27 sym budget=500 cubes=2707 split=194 empty=0 cap=2458 drat=55 unsat_nodrat=0 maxconf=491 drat_bytes=2765847 drat_time=1.84 time=6.20 status=NOCOVER wall=6.2
+FINDTIMEOUT n=109 q=3
+RESULT n=110 q=5 nprimes=27 sym budget=500 cubes=2803 split=202 empty=0 cap=2498 drat=103 unsat_nodrat=0 maxconf=503 drat_bytes=4469057 drat_time=3.19 time=8.55 status=NOCOVER wall=8.6
+FINDTIMEOUT n=110 q=3
+RESULT n=111 q=5 nprimes=27 sym budget=500 cubes=2470 split=181 empty=0 cap=2186 drat=103 unsat_nodrat=0 maxconf=499 drat_bytes=3956844 drat_time=3.14 time=8.16 status=NOCOVER wall=8.2
+RESULT n=111 q=3 nprimes=28 sym budget=3000 cubes=10351 split=229 empty=0 cap=6775 drat=0 unsat_nodrat=3346 maxconf=2986 drat_bytes=0 drat_time=0.0 time=16.82 status=COVER witness=3:2,5:2,7:3,11:10,13:7,17:0,19:13,23:7,29:6,31:17,37:32,41:8,43:15,47:16,53:28,59:19,61:39,67:36,71:25,73:18,79:9,83:1,89:40,97:61,101:4,103:60,107:55,109:75 wall=16.9
+RESULT n=112 q=5 nprimes=27 sym budget=500 cubes=2121 split=160 empty=0 cap=1871 drat=90 unsat_nodrat=0 maxconf=499 drat_bytes=2902583 drat_time=2.81 time=7.29 status=NOCOVER wall=7.3
+FINDTIMEOUT n=112 q=3
+RESULT n=113 q=5 nprimes=28 sym budget=500 cubes=9565 split=596 empty=0 cap=8664 drat=305 unsat_nodrat=0 maxconf=499 drat_bytes=13201610 drat_time=9.83 time=27.08 status=NOCOVER wall=27.1
+FINDTIMEOUT n=113 q=3
+RESULT n=114 q=5 nprimes=28 sym budget=500 cubes=8806 split=555 empty=0 cap=7885 drat=366 unsat_nodrat=0 maxconf=496 drat_bytes=13960446 drat_time=10.99 time=27.71 status=NOCOVER wall=27.7
+FINDTIMEOUT n=114 q=3
+RESULT n=115 q=5 nprimes=28 sym budget=500 cubes=7594 split=487 empty=0 cap=6776 drat=331 unsat_nodrat=0 maxconf=502 drat_bytes=14643498 drat_time=9.45 time=23.49 status=NOCOVER wall=23.5
+FINDTIMEOUT n=115 q=3
+RESULT n=116 q=5 nprimes=28 sym budget=500 cubes=6613 split=428 empty=0 cap=5878 drat=307 unsat_nodrat=0 maxconf=504 drat_bytes=12692714 drat_time=9.28 time=22.74 status=NOCOVER wall=22.8
+FINDTIMEOUT n=116 q=3
+RESULT n=117 q=5 nprimes=28 sym budget=500 cubes=4755 split=316 empty=0 cap=4204 drat=235 unsat_nodrat=0 maxconf=504 drat_bytes=9265952 drat_time=6.08 time=14.62 status=NOCOVER wall=14.6
+FINDTIMEOUT n=117 q=3
+RESULT n=118 q=5 nprimes=28 sym budget=500 cubes=4070 split=273 empty=0 cap=3620 drat=177 unsat_nodrat=0 maxconf=504 drat_bytes=7286944 drat_time=4.56 time=11.52 status=NOCOVER wall=11.5
+RESULT n=118 q=5 nprimes=28 sym budget=500 cubes=4070 split=273 empty=0 cap=3620 drat=177 unsat_nodrat=0 maxconf=504 drat_bytes=7286944 drat_time=4.56 time=11.77 status=NOCOVER wall=11.8
+FINDTIMEOUT n=118 q=3
+RESULT n=119 q=5 nprimes=28 sym budget=500 cubes=3115 split=214 empty=0 cap=2781 drat=120 unsat_nodrat=0 maxconf=504 drat_bytes=5271204 drat_time=3.71 time=10.09 status=NOCOVER wall=10.1
+FINDTIMEOUT n=119 q=3
+RESULT n=120 q=5 nprimes=28 sym budget=500 cubes=2731 split=192 empty=0 cap=2445 drat=94 unsat_nodrat=0 maxconf=501 drat_bytes=4382788 drat_time=3.01 time=9.05 status=NOCOVER wall=9.1
+FINDTIMEOUT n=120 q=3
+RESULT n=121 q=5 nprimes=28 sym budget=500 cubes=2156 split=155 empty=0 cap=1936 drat=65 unsat_nodrat=0 maxconf=501 drat_bytes=2974173 drat_time=2.17 time=6.85 status=NOCOVER wall=6.9
+FINDTIMEOUT n=121 q=3
+RESULT n=122 q=5 nprimes=28 sym budget=500 cubes=1838 split=133 empty=0 cap=1656 drat=49 unsat_nodrat=0 maxconf=482 drat_bytes=2224594 drat_time=1.86 time=6.26 status=NOCOVER wall=6.3
+FINDTIMEOUT n=122 q=3
+RESULT n=123 q=5 nprimes=28 sym budget=500 cubes=1356 split=101 empty=0 cap=1205 drat=50 unsat_nodrat=0 maxconf=497 drat_bytes=2547448 drat_time=1.92 time=5.53 status=NOCOVER wall=5.6
+FINDTIMEOUT n=123 q=3
+RESULT n=124 q=5 nprimes=28 sym budget=500 cubes=1378 split=101 empty=0 cap=1246 drat=31 unsat_nodrat=0 maxconf=496 drat_bytes=1595736 drat_time=1.22 time=4.44 status=NOCOVER wall=4.5
+FINDTIMEOUT n=124 q=3
+RESULT n=125 q=5 nprimes=28 sym budget=500 cubes=1091 split=82 empty=0 cap=989 drat=20 unsat_nodrat=0 maxconf=496 drat_bytes=1103740 drat_time=0.8 time=3.44 status=NOCOVER wall=3.5
+FINDTIMEOUT n=125 q=3
+RESULT n=126 q=5 nprimes=28 sym budget=500 cubes=1065 split=80 empty=0 cap=964 drat=21 unsat_nodrat=0 maxconf=493 drat_bytes=838461 drat_time=0.84 time=3.26 status=NOCOVER wall=3.3
+FINDTIMEOUT n=126 q=3
+RESULT n=127 q=5 nprimes=29 sym budget=500 cubes=2699 split=184 empty=0 cap=2480 drat=35 unsat_nodrat=0 maxconf=502 drat_bytes=1910775 drat_time=1.34 time=6.68 status=NOCOVER wall=6.7
+FINDTIMEOUT n=127 q=3
+RESULT n=128 q=5 nprimes=29 sym budget=500 cubes=2754 split=189 empty=0 cap=2500 drat=65 unsat_nodrat=0 maxconf=496 drat_bytes=3544491 drat_time=2.12 time=7.50 status=NOCOVER wall=7.5
+FINDTIMEOUT n=128 q=3
+RESULT n=129 q=5 nprimes=29 sym budget=500 cubes=2256 split=157 empty=0 cap=2048 drat=51 unsat_nodrat=0 maxconf=493 drat_bytes=2795846 drat_time=1.8 time=6.44 status=NOCOVER wall=6.5
+FINDTIMEOUT n=129 q=3
+RESULT n=130 q=5 nprimes=29 sym budget=500 cubes=1745 split=124 empty=0 cap=1580 drat=41 unsat_nodrat=0 maxconf=493 drat_bytes=2551452 drat_time=1.42 time=5.23 status=NOCOVER wall=5.3
+FINDTIMEOUT n=130 q=3
+RESULT n=131 q=5 nprimes=30 sym budget=500 cubes=7394 split=453 empty=0 cap=6818 drat=123 unsat_nodrat=0 maxconf=502 drat_bytes=9084146 drat_time=4.17 time=17.47 status=NOCOVER wall=17.5
+FINDTIMEOUT n=131 q=3
+RESULT n=132 q=5 nprimes=30 sym budget=500 cubes=6429 split=404 empty=0 cap=5875 drat=150 unsat_nodrat=0 maxconf=502 drat_bytes=7823706 drat_time=3.98 time=14.08 status=NOCOVER wall=14.1
+FINDTIMEOUT n=132 q=3
+RESULT n=133 q=5 nprimes=30 sym budget=500 cubes=5315 split=332 empty=0 cap=4825 drat=158 unsat_nodrat=0 maxconf=501 drat_bytes=7157443 drat_time=4.19 time=13.31 status=NOCOVER wall=13.3
+FINDTIMEOUT n=133 q=3
+RESULT n=134 q=5 nprimes=30 sym budget=500 cubes=4798 split=309 empty=0 cap=4347 drat=142 unsat_nodrat=0 maxconf=501 drat_bytes=6057084 drat_time=4.01 time=12.92 status=NOCOVER wall=13.0
+FINDTIMEOUT n=134 q=3
+RESULT n=135 q=5 nprimes=30 sym budget=500 cubes=4246 split=281 empty=0 cap=3852 drat=113 unsat_nodrat=0 maxconf=499 drat_bytes=4574101 drat_time=3.27 time=11.42 status=NOCOVER wall=11.4
+FINDTIMEOUT n=135 q=3
+RESULT n=136 q=5 nprimes=30 sym budget=500 cubes=3817 split=258 empty=0 cap=3462 drat=97 unsat_nodrat=0 maxconf=502 drat_bytes=3913670 drat_time=2.86 time=10.07 status=NOCOVER wall=10.1
+FINDTIMEOUT n=136 q=3
+RESULT n=137 q=5 nprimes=31 sym budget=500 cubes=14002 split=821 empty=0 cap=12993 drat=188 unsat_nodrat=0 maxconf=501 drat_bytes=13012485 drat_time=5.06 time=23.96 status=NOCOVER wall=24.0
+FINDTIMEOUT n=137 q=3
+RESULT n=138 q=5 nprimes=31 sym budget=500 cubes=14584 split=863 empty=0 cap=13500 drat=221 unsat_nodrat=0 maxconf=501 drat_bytes=14923537 drat_time=6.05 time=26.83 status=NOCOVER wall=26.9
+FINDTIMEOUT n=138 q=3
+RESULT n=139 q=5 nprimes=32 sym budget=500 cubes=60104 split=3117 empty=0 cap=56258 drat=729 unsat_nodrat=0 maxconf=504 drat_bytes=48208748 drat_time=21.24 time=103.98 status=NOCOVER wall=104.0
+FINDTIMEOUT n=139 q=3
+RESULT n=140 q=5 nprimes=32 sym budget=500 cubes=67773 split=3560 empty=0 cap=63199 drat=1014 unsat_nodrat=0 maxconf=503 drat_bytes=63938525 drat_time=32.27 time=140.11 status=NOCOVER wall=140.1
+FINDTIMEOUT n=140 q=3
+RESULT n=141 q=5 nprimes=32 sym budget=500 cubes=62443 split=3318 empty=0 cap=58150 drat=975 unsat_nodrat=0 maxconf=501 drat_bytes=62205738 drat_time=32.76 time=142.37 status=NOCOVER wall=142.4
+FINDTIMEOUT n=141 q=3
+RESULT n=142 q=5 nprimes=32 sym budget=500 cubes=62120 split=3317 empty=0 cap=57631 drat=1172 unsat_nodrat=0 maxconf=506 drat_bytes=69397391 drat_time=42.2 time=166.89 status=NOCOVER wall=166.9
+FINDTIMEOUT n=142 q=3
+RESULT n=143 q=5 nprimes=32 sym budget=500 cubes=55525 split=3000 empty=0 cap=51429 drat=1096 unsat_nodrat=0 maxconf=503 drat_bytes=56059808 drat_time=39.65 time=155.00 status=NOCOVER wall=155.0
+FINDTIMEOUT n=143 q=3
+RESULT n=144 q=5 nprimes=32 sym budget=500 cubes=53035 split=2848 empty=0 cap=48762 drat=1425 unsat_nodrat=0 maxconf=506 drat_bytes=70145345 drat_time=53.13 time=177.52 status=NOCOVER wall=177.6
+FINDTIMEOUT n=144 q=3
+RESULT n=145 q=5 nprimes=32 sym budget=500 cubes=40129 split=2198 empty=0 cap=36915 drat=1016 unsat_nodrat=0 maxconf=503 drat_bytes=53795240 drat_time=37.03 time=129.67 status=NOCOVER wall=129.7
+FINDTIMEOUT n=145 q=3
+RESULT n=146 q=5 nprimes=32 sym budget=500 cubes=40212 split=2191 empty=0 cap=36987 drat=1034 unsat_nodrat=0 maxconf=512 drat_bytes=56906696 drat_time=30.98 time=104.75 status=NOCOVER wall=104.8
+FINDTIMEOUT n=146 q=3
+RESULT n=147 q=5 nprimes=32 sym budget=500 cubes=32011 split=1788 empty=0 cap=29437 drat=786 unsat_nodrat=0 maxconf=503 drat_bytes=44743174 drat_time=24.64 time=88.02 status=NOCOVER wall=88.1
+FINDTIMEOUT n=147 q=3
+RESULT n=148 q=5 nprimes=32 sym budget=500 cubes=26648 split=1511 empty=0 cap=24486 drat=651 unsat_nodrat=0 maxconf=503 drat_bytes=37267247 drat_time=19.76 time=71.76 status=NOCOVER wall=71.8
+FINDTIMEOUT n=148 q=3
+RESULT n=149 q=5 nprimes=33 sym budget=500 cubes=116847 split=5820 empty=0 cap=109309 drat=1718 unsat_nodrat=0 maxconf=505 drat_bytes=120417109 drat_time=57.64 time=255.58 status=NOCOVER wall=255.6
+FINDTIMEOUT n=149 q=3
+RESULT n=150 q=5 nprimes=33 sym budget=500 cubes=111273 split=5632 empty=0 cap=103567 drat=2074 unsat_nodrat=0 maxconf=508 drat_bytes=133813690 drat_time=71.38 time=282.00 status=NOCOVER wall=282.0
+FINDTIMEOUT n=150 q=3

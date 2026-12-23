@@ -1,0 +1,6 @@
+UNSAT n=30 q=3 nprimes=9 vars=127 clauses=1163 time=0.33
+binary DRAT proof saved to a.drat (1830959 bytes)
+empty proof: s NOT VERIFIED
+bogus proof: s NOT VERIFIED
+real proof: s VERIFIED
+(drat-trim prints a carriage return before 's ...'; the scripts compare line.strip())

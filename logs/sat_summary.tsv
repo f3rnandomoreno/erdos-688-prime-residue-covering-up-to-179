@@ -1,0 +1,141 @@
+# n	L	next_prime	next_refuted_by	cubes	cap	drat	drat_bytes	time_next	refuted
+11	2	3	capacity(C=10<n)	0	0	0	0	0	-
+12	2	3	capacity(C=11<n)	0	0	0	0	0	-
+13	2	3	cubes+drat	1	0	1	152	0.03	3
+14	2	3	cubes+drat	1	0	1	137	0.03	3
+15	2	3	cubes+drat	1	0	1	120	0.03	3
+16	2	3	cubes+drat	1	0	1	280	0.03	3
+17	2	3	cubes+drat	1	0	1	1973	0.03	3
+18	2	3	cubes+drat	1	0	1	1929	0.03	3
+19	2	3	cubes+drat	3	2	0	0	0.00	3
+20	2	3	cubes+drat	3	2	0	0	0.00	3
+21	2	3	cubes+drat	3	2	0	0	0.00	3
+22	2	3	cubes+drat	3	1	1	192	0.03	3
+23	2	3	cubes+drat	3	0	2	1245	0.07	3
+24	2	3	cubes+drat	3	0	2	1424	0.07	3
+25	2	3	cubes+drat	3	0	2	715	0.06	3
+26	2	3	cubes+drat	3	1	1	239	0.03	3
+27	2	3	cubes+drat	3	2	0	0	0.00	3
+28	2	3	cubes+drat	3	2	0	0	0.00	3
+29	2	3	cubes+drat	3	2	0	0	0.01	3
+30	2	3	cubes+drat	3	2	0	0	0.00	3
+31	2	3	cubes+drat	13	9	1	526	0.04	3
+32	2	3	cubes+drat	8	4	2	12131	0.07	3
+33	2	3	cubes+drat	3	0	2	13163	0.07	3
+34	2	3	cubes+drat	8	3	3	8241	0.10	3
+35	2	3	cubes+drat	3	0	2	5495	0.07	3
+36	2	3	cubes+drat	8	5	1	1144	0.04	3
+37	2	3	cubes+drat	13	2	8	18781	0.27	3
+38	2	3	cubes+drat	13	3	7	5123	0.22	3
+39	2	3	cubes+drat	8	2	4	14563	0.14	3
+40	2	3	cubes+drat	13	5	5	4396	0.16	3
+41	2	3	cubes+drat	41	17	17	19542	0.50	3
+42	2	3	cubes+drat	34	10	18	21286	0.54	3
+43	3	5	capacity(C=41<n)	0	0	0	0	0	-
+44	3	5	capacity(C=42<n)	0	0	0	0	0	-
+45	2	3	cubes+drat	138	63	57	83137	1.65	3
+46	2	3	cubes+drat	105	34	56	96235	1.65	3
+47	3	5	capacity(C=46<n)	0	0	0	0	0	-
+48	3	5	capacity(C=47<n)	0	0	0	0	0	-
+49	3	5	capacity(C=47<n)	0	0	0	0	0	-
+50	2	3	cubes+drat	358	204	116	206299	3.65	3
+51	2	3	cubes+drat	314	198	82	146641	2.39	3
+52	2	3	cubes+drat	259	168	62	136077	1.93	3
+53	2	3	cubes+drat	1305	740	452	1298047	13.36	3
+54	2	3	cubes+drat	1125	560	466	1420151	13.41	3
+55	2	3	cubes+drat	1022	536	394	1027741	11.39	3
+56	2	3	cubes+drat	796	404	318	868202	9.28	3
+57	2	3	cubes+drat	620	288	272	616753	8.12	3
+58	2	3	cubes+drat	570	295	219	616302	6.65	3
+59	2	3	cubes+drat	4787	2693	1735	4370368	50.72	5,3
+60	2	3	cubes+drat	4509	2329	1837	5026555	51.78	5,3
+61	3	5	cubes+drat	4	3	0	0	0.01	5
+62	3	5	cubes+drat	4	3	0	0	0.01	5
+63	3	5	cubes+drat	4	3	0	0	0.01	5
+64	3	5	cubes+drat	4	3	0	0	0.01	5
+65	3	5	cubes+drat	4	3	0	0	0.01	5
+66	2	3	cubes+drat	14478	8006	5524	13597045	158.88	5,3
+67	3	5	cubes+drat	4	3	0	0	0.01	5
+68	3	5	cubes+drat	4	3	0	0	0.01	5
+69	3	5	cubes+drat	4	3	0	0	0.01	5
+70	3	5	cubes+drat	4	3	0	0	0.01	5
+71	3	5	cubes+drat	4	3	0	0	0.01	5
+72	3	5	cubes+drat	4	3	0	0	0.02	5
+73	3	5	cubes+drat	4	3	0	0	0.01	5
+74	3	5	cubes+drat	4	3	0	0	0.02	5
+75	3	5	cubes+drat	4	3	0	0	0.01	5
+76	3	5	cubes+drat	4	3	0	0	0.01	5
+77	3	5	cubes+drat	4	3	0	0	0.01	5
+78	3	5	cubes+drat	4	3	0	0	0.01	5
+79	3	5	cubes+drat	4	3	0	0	0.02	5
+80	3	5	cubes+drat	11	9	0	0	0.03	5
+81	3	5	cubes+drat	4	3	0	0	0.02	5
+82	3	5	cubes+drat	4	3	0	0	0.02	5
+83	3	5	cubes+drat	4	3	0	0	0.02	5
+84	3	5	cubes+drat	4	3	0	0	0.02	5
+85	3	5	cubes+drat	11	9	0	0	0.03	5
+86	3	5	cubes+drat	18	15	0	0	0.04	5
+87	3	5	cubes+drat	18	15	0	0	0.04	5
+88	3	5	cubes+drat	18	15	0	0	0.04	5
+89	3	5	cubes+drat	25	21	0	0	0.05	5
+90	3	5	cubes+drat	25	19	2	69883	0.16	5
+91	3	5	cubes+drat	25	21	0	0	0.06	5
+92	3	5	cubes+drat	25	21	0	0	0.06	5
+93	3	5	cubes+drat	25	21	0	0	0.06	5
+94	3	5	cubes+drat	25	21	0	0	0.06	5
+95	3	5	cubes+drat	18	15	0	0	0.05	5
+96	3	5	cubes+drat	25	21	0	0	0.08	5
+97	3	5	cubes+drat	69	61	0	0	0.15	5
+98	3	5	cubes+drat	47	35	6	276938	0.46	5
+99	3	5	cubes+drat	36	26	5	189782	0.35	5
+100	UNDETERMINED(FIND_TIMEOUT(40s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+101	3	5	cubes+drat	104	89	4	137583	0.44	5
+102	3	5	cubes+drat	91	77	4	66811	0.38	5
+103	3	5	cubes+drat	257	232	1	63661	0.41	5
+104	3	5	cubes+drat	290	260	3	172874	0.57	5
+105	UNDETERMINED(FIND_TIMEOUT(40s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+106	3	5	cubes+drat	240	211	6	407685	0.78	5
+107	3	5	cubes+drat	568	513	6	391615	1.28	5
+108	3	5	cubes+drat	728	659	8	315087	1.49	5
+109	UNDETERMINED(FIND_TIMEOUT(40s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+110	UNDETERMINED(FIND_TIMEOUT(40s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+111	3	5	cubes+drat	2470	2186	103	3956844	8.16	5
+112	UNDETERMINED(FIND_TIMEOUT(40s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+113	UNDETERMINED(FIND_TIMEOUT(40s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+114	UNDETERMINED(FIND_TIMEOUT(40s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+115	UNDETERMINED(FIND_TIMEOUT(40s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+116	UNDETERMINED(FIND_TIMEOUT(40s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+117	UNDETERMINED(FIND_TIMEOUT(40s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+118	UNDETERMINED(FIND_TIMEOUT(15s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+119	UNDETERMINED(FIND_TIMEOUT(15s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+120	UNDETERMINED(FIND_TIMEOUT(15s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+121	UNDETERMINED(FIND_TIMEOUT(15s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+122	UNDETERMINED(FIND_TIMEOUT(15s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+123	UNDETERMINED(FIND_TIMEOUT(15s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+124	UNDETERMINED(FIND_TIMEOUT(15s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+125	UNDETERMINED(FIND_TIMEOUT(15s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+126	UNDETERMINED(FIND_TIMEOUT(15s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+127	UNDETERMINED(FIND_TIMEOUT(15s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+128	UNDETERMINED(FIND_TIMEOUT(15s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+129	UNDETERMINED(FIND_TIMEOUT(15s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+130	UNDETERMINED(FIND_TIMEOUT(15s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+131	UNDETERMINED(FIND_TIMEOUT(15s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+132	UNDETERMINED(FIND_TIMEOUT(15s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+133	UNDETERMINED(FIND_TIMEOUT(15s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+134	UNDETERMINED(FIND_TIMEOUT(15s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+135	UNDETERMINED(FIND_TIMEOUT(15s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+136	UNDETERMINED(FIND_TIMEOUT(15s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+137	UNDETERMINED(FIND_TIMEOUT(15s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+138	UNDETERMINED(FIND_TIMEOUT(15s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+139	UNDETERMINED(FIND_TIMEOUT(15s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+140	UNDETERMINED(FIND_TIMEOUT(15s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+141	UNDETERMINED(FIND_TIMEOUT(15s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+142	UNDETERMINED(FIND_TIMEOUT(15s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+143	UNDETERMINED(FIND_TIMEOUT(15s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+144	UNDETERMINED(FIND_TIMEOUT(15s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+145	UNDETERMINED(FIND_TIMEOUT(15s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+146	UNDETERMINED(FIND_TIMEOUT(15s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+147	UNDETERMINED(FIND_TIMEOUT(15s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+148	UNDETERMINED(FIND_TIMEOUT(15s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+149	UNDETERMINED(FIND_TIMEOUT(15s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5
+150	UNDETERMINED(FIND_TIMEOUT(15s x4, no DRAT run attempted) at q=3)	-	-	-	-	-	-	-	5

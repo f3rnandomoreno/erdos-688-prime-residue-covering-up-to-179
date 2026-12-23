@@ -1,0 +1,4 @@
+RESULT n=157 q=5 nprimes=35 opts=FDS,prefix99 nodes=341140 time=0.645 status=NOCOVER
+RESULT n=163 q=5 nprimes=36 opts=FDS,prefix99 nodes=1102391 time=2.326 status=NOCOVER
+RESULT n=173 q=5 nprimes=38 opts=FDS,prefix99 nodes=24799042 time=56.964 status=NOCOVER
+RESULT n=179 q=5 nprimes=39 opts=FDS,prefix99 nodes=92730957 time=201.471 status=NOCOVER

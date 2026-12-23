@@ -1,0 +1,2 @@
+RESULT n=156 q=5 nprimes=34 sym budget=500 cubes=367504 split=16829 empty=0 cap=339847 drat=10828 unsat_nodrat=0 maxconf=515 drat_bytes=574205890 drat_time=360.33 time=1116.65 status=NOCOVER
+rc=0
